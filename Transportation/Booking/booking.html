@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Transportation - KBTâmbo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header>
+        <div class="header-background"></div>
+        <div class="header-content">
+            <div class="logo">
+                <img src="../../Logo KB.png" alt="KBTâmbo Logo" class="logo-img">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="#">Guided Tours</a></li>
+                    <li><a href="../main.html">Transportation</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">More</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section para formulario -->
+    <section class="booking-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Book Your Transportation</h1>
+            <p>Fill out the form below to reserve your private transport service</p>
+        </div>
+    </section>
+
+    <!-- Formulario de Reserva -->
+    <section class="booking-form-section">
+        <div class="services-container">
+            <!-- REEMPLAZA ESTA URL CON TU FORMSPREE ID -->
+            <form class="booking-form" action="https://formspree.io/f/xkgpgbke" method="POST">
+                
+                <!-- Información Personal -->
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-row">
+                        <div class="form-group full-width">
+                            <label for="full-name">First and Last name *</label>
+                            <input type="text" id="full-name" name="full-name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsapp">WhatsApp Number *</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fechas y Pasajeros -->
+                <div class="form-section">
+                    <h3>Trip Details</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dates">Dates of needed transportation *</label>
+                            <input type="text" id="dates" name="dates" placeholder="E.g. January 22-25, 2024" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="passengers">Number of passengers *</label>
+                            <input type="number" id="passengers" name="passengers" min="1" max="20" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tipo de Vehículo -->
+                <div class="form-section">
+                    <h3>Vehicle Type</h3>
+                    <div class="form-group full-width">
+                        <label for="vehicle-type">Type of vehicle *</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="vehicle-taxi" name="vehicle-type" value="taxi" required>
+                                <label for="vehicle-taxi">Taxi (up to 3 people with suitcases or 4 people no suitcases)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="vehicle-van" name="vehicle-type" value="van" required>
+                                <label for="vehicle-van">Van (up to 8 people, including suitcases)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="vehicle-both" name="vehicle-type" value="both" required>
+                                <label for="vehicle-both">Both (different on depending on the day)</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="both-details">Expound below if you selected "Both" (E.g. 1/22: van, 1/23: taxi)</label>
+                        <textarea id="both-details" name="both-details" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Tipo de Transporte -->
+                <div class="form-section">
+                    <h3>Transportation Type</h3>
+                    <div class="form-group full-width">
+                        <label for="transport-type">Type of transportation *</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="type-direct" name="transport-type" value="direct" required>
+                                <label for="type-direct">Transportation from Cusco to Ollantaytambo</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="type-half" name="transport-type" value="half" required>
+                                <label for="type-half">1/2 day; up to 4.5 hours (visits Salt Mines & Moray or Pisac town & market)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="type-three" name="transport-type" value="three" required>
+                                <label for="type-three">3/4 day; up to 6.5 hours (visits Salt Mines, Moray, & Chincheros or Pisac town, market, & a ruin)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="type-full" name="transport-type" value="full" required>
+                                <label for="type-full">Full day; up to 8 hours (visits Pisac town, market, Chincheros, Salt Mines, and Moray)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="type-other" name="transport-type" value="other" required>
+                                <label for="type-other">Other; I need two or more days of one of these services</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="other-details">Expound on the question above.</label>
+                        <textarea id="other-details" name="other-details" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Servicios y Paradas -->
+                <div class="form-section">
+                    <h3>Service Details</h3>
+                    <div class="form-group full-width">
+                        <label for="service-stops">Service and stops you wish to make on each date *<br>
+                            <small>(E.g. 1/22: 1/2 day: Pisac town & market)<br>
+                            (1/23: full day: Pisac town, market, Chincheros, Salt Mines, and Moray)</small>
+                        </label>
+                        <textarea id="service-stops" name="service-stops" rows="4" required></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="pickup-dropoff">Pickup & drop-off location for each date *<br>
+                            <small>(E.g. 1/22, Pickup, Tanupua Lodge, Ollantaytambo. Dropoff, Tanupua Lodge, Ollantaytambo)</small>
+                        </label>
+                        <textarea id="pickup-dropoff" name="pickup-dropoff" rows="4" required></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="flight-info">If you are going to be picked up at the airport, please put your flight number and airline</label>
+                        <input type="text" id="flight-info" name="flight-info">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="pickup-times">Pickup time for each date *<br>
+                            <small>(E.g. 1/22: 9AM, 1/23: 10AM)</small>
+                        </label>
+                        <textarea id="pickup-times" name="pickup-times" rows="3" required></textarea>
+                    </div>
+                </div>
+
+                <!-- Comentarios Adicionales -->
+                <div class="form-section">
+                    <h3>Additional Information</h3>
+                    <div class="form-group full-width">
+                        <label for="comments">Other comments</label>
+                        <textarea id="comments" name="comments" rows="4" placeholder="Any special requirements or additional information..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Campos ocultos para Formspree -->
+                <input type="hidden" name="_subject" value="Nueva Reserva de Transporte - KBTâmbo">
+                <input type="hidden" name="_language" value="es">
+
+                <!-- Botón de Envío -->
+                <div class="form-actions">
+                    <button type="submit" class="submit-button">Submit Booking Request</button>
+                    <p class="form-note">We'll confirm your booking within 24 hours</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <script src="js.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KBTâmbo - Viajes y Aventuras</title>
+    <link rel="stylesheet" href="xd.css">
+</head>
+<body>
+
+    <video id="video-background" autoplay muted loop>
+        <source src="video.mp4" type="video/mp4">
+        Tu navegador no soporta videos HTML5.
+    </video>
+    <div class="overlay"></div>
+    
+    
+    <header>
+        <div class="header-background"></div>
+        <div class="header-content">
+            <div class="logo">
+                <img src="Logo KB.png" alt="KBTâmbo Logo" class="logo-img">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Guided Tours</a></li>
+                    <li><a href="Transportation/main.html">Transportation</a></li>
+                    <li><a href="Blog/main.html">Blog</a></li>
+                    <li><a href="#">More</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="hero">
+    <h1>Let us plan your next trip</h1>
+    <p>Our trips are crafted for travelers who want to go off the beaten path, experience local cultures up close, and have an unforgettable adventure. Guided every step of the way by our expert local guides.</p>
+    </section>
+
+    <!-- Sección de Servicios (reemplaza a Latest Adventures) -->
+    <section class="services-section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p class="section-subtitle">Discover what we can offer for your adventure</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="Imagenes/Train-ride-to-Machu-Pichu-jpg.jpeg" alt="Transportation Service">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Transportation</h3>
+                        <p>Comfortable and reliable transportation services for all your travel needs in the Sacred Valley and beyond.</p>
+                        <a href="Transportation/main.html" class="service-link">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="Imagenes/unloading-bikes.jpg" alt="Bike Tours Service">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Bike Tours</h3>
+                        <p>Experience the thrill of mountain biking through the stunning landscapes of the Sacred Valley with our expert guides.</p>
+                        <a href="#" class="service-link">Explore Tours</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección Why Travel With Us con texto directamente sobre el banner -->
+    <section class="why-travel-section">
+        <div class="why-travel-banner">
+            <video autoplay muted loop>
+                <source src="videoplayback.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+            <div class="why-travel-banner-overlay"></div>
+        </div>
+        
+        <div class="why-travel-container">
+            <div class="why-travel-content">
+                <h2>Why you should travel with us</h2>
+                <p>We are well known for our trekking, hiking, and mountain biking trips around Ollantaytambo, Cusco, and Machu Picchu. We specialize in small group adventures and offer local experiences you simply won't find anywhere else.</p>
+                <p>We have been leading explorations since 2001, taking part in multiple pro mountain bike filming expeditions and publishing the definitive Trail Guidebook for Machu Picchu and the surrounding area!</p>
+                <a href="#" class="why-travel-cta">Check It Out</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Control de audio -->
+    <div class="audio-control" onclick="toggleAudio()">
+        <svg id="audio-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 9V15H7L12 20V4L7 9H3Z" fill="currentColor"/>
+            <path id="sound-wave" d="M16 6V18M20 3V21M24 0V24" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display: none;"/>
+            <line id="mute-line" x1="20" y1="4" x2="4" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display: none;"/>
+        </svg>
+    </div>
+    
+    <script src="xd.js"></script>
+
+    <!-- Sección About Us -->
+<section class="about-section">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Hi, we're Tunupa Tours!</h2>
+    <p>Our business began with a simple idea: to create a tour agency in partnership with local communities, combining a small hostel with an adventure travel company. The name "Tunupa" pays homage to an Andean deity, reflecting our deep respect for the local culture and people.</p>
+    
+    <p><strong>We know you.</strong> You're the kind of traveler who usually plans your own routes—heck, you're often your own guide! We get it. That's why at Tunupa, we only operate trips where we can add real value. In fact, it would often cost you more or be more complex to go it alone.</p>  
+    <p>We specialize in crafting <em>genuine experiences</em>—whether private or in small groups—and we excel at handling the complex logistics that are ultimately crucial to your trip's success. Our trips are designed for those who want to venture off the beaten path, learn about and experience different cultures from the inside, and have a fantastically good time.</p>
+                    <div class="divider"></div>
+                    
+                    <div class="reach-out">
+                        <h3>Reach out</h3>
+                        <a href="#" class="contact-button">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="Imagenes/about-team.jpg" alt="KB Tambo Team" class="team-photo">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Sección Ubicación con Mapa Real -->
+<section class="location-section">
+    <div class="container">
+        <div class="location-header">
+            <h2>Find Us</h2>
+            <p class="location-subtitle">Visit Tunupa Tours in the Sacred Valley</p>
+        </div>
+        
+        <div class="map-container">
+            <!-- Tu mapa específico de Google Maps -->
+            <iframe 
+                id="tunupa-map"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d230.7056525185507!2d-72.24602616545305!3d-13.26043377226567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2spe!4v1761505350683!5m2!1sen!2spe" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+</body>
+</html>
